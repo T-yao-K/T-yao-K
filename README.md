@@ -67,6 +67,10 @@ https://github.com/user-attachments/assets/e8b1e846-7c98-441a-b41a-37c2a2c51e5b
 
 ## やったこと
 ### 2026
+- VR体験会開催
+  - [活動記録1](https://energetic-case-c23.notion.site/VR-35c1df40b1ae80a1af83c103c79a9ec2)
+  - [活動記録2](https://energetic-case-c23.notion.site/VR-3631df40b1ae80d8a192e3338a0933ba)
+  - [イベント告知ページ](https://energetic-case-c23.notion.site/VR-in-34e1df40b1ae80b6968ed91eddd57a11)
 - FUGU卒業式
   - [活動記録](https://energetic-case-c23.notion.site/FUGU-2026-3321df40b1ae80df8809f0aa706ae570)
 - Iwaken Lab. 大LT祭 実行委員長
