@@ -11,7 +11,7 @@
 - [Iwaken Lab.](https://www.iwakenlab.jp/)
   - 夏メン(2024/08,09),メンバー(2024/10~)
 - [山口VRサークルFulldive Universal Gateway Unit](https://yamaguchi-vr-fugu.vercel.app/)
-  - 代表(2024/11~)
+  - 代表(2024/11~2026/8)
 - [株式会社 forgers](https://forgers.co.jp/)
   - インターン(2024/12~2026/1)
   - Unity・WebFEエンジニア
@@ -67,6 +67,36 @@ https://github.com/user-attachments/assets/e8b1e846-7c98-441a-b41a-37c2a2c51e5b
 
 ## やったこと
 ### 2026
+- XR Kaigi 2026 若手クリエイターエリアにて「Make with Puppet」を展示
+  - [X発信](https://x.com/T_yao_K/status/2127071500377424101)
+- 個人サイト公開
+  - [tolpaz.com](https://tolpaz.com/)
+- 記事執筆
+  - [「結局ぜんぶ自分でやっている」リーダーへ。方向性を決めて任せる考え方](https://note.com/tolpaz/n/ne5af15a22b6d)
+- FUGUの運営を後輩へ引き継ぎ
+  - 新運営向けに、コミュニティ・イベント運営の勉強会を開催（講師担当）
+- 日本バーチャルリアリティ学会大会（富山）にて展示発表
+- UniMagic 8期修了
+  - 修了制作としてパーティクルライブを制作
+  - [X発信](https://x.com/T_yao_K/status/2093714383650299945)
+- VRゲーム「BLACK HOLE MASTER」リリース
+  - MyDearest株式会社にて、Unityエンジニアとして開発に参加
+  - [Meta Quest ストア](https://www.meta.com/ja-jp/experiences/black-hole-master/2418095445268281/)
+- FUGU×Code for Yamaguchi「3Dスキャン＆VR体験イベント」開催 in 宇部市ときわ公園
+  - 企画・全体統括
+  - [告知](https://x.com/Y_vr_FUGU/status/2084232825684050037)
+  - [開催報告](https://x.com/T_yao_K/status/2091456355974750614)
+- 記事執筆
+  - [スキャンソンとは何か？ ｜ サークルで2年間続けてきた「街を3Dスキャンして遊ぶ」イベントの話](https://note.com/tolpaz/n/n821a04adcf62)
+- MIRAI CREATOR'Z 2026 選出
+  - 個人・暮らし部門 TOP100
+  - [X発信](https://x.com/T_yao_K/status/2075956449935851957)
+  - [PR TIMES](https://prtimes.jp/main/html/rd/p/000000006.000155638.html)
+- Iwaken Lab. 5周年記念イベントにて「Make with Puppet」を展示
+  - [X発信](https://x.com/T_yao_K/status/2074303810978332834)
+- FUGUスキャンソン in 門司港・下関
+  - 過去最多人数で開催
+  - [X発信](https://x.com/T_yao_K/status/2071164737963069862)
 - BitSummitGameJamにて、XR部門賞受賞
   - [X報告](https://x.com/T_yao_K/status/2058428158760849874?s=20)
   - [報告note](https://note.com/tolpaz/n/n9a69a4dd6264?sub_rt=share_sb)
