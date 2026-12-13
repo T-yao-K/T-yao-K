@@ -89,7 +89,7 @@ https://github.com/user-attachments/assets/e8b1e846-7c98-441a-b41a-37c2a2c51e5b
 - 記事執筆
   - [スキャンソンとは何か？ ｜ サークルで2年間続けてきた「街を3Dスキャンして遊ぶ」イベントの話](https://note.com/tolpaz/n/n821a04adcf62)
 - MIRAI CREATOR'Z 2026 選出
-  - 個人・暮らし部門 TOP100
+  - 個人・暮らし部門 NEXT100
   - [X発信](https://x.com/T_yao_K/status/2075956449935851957)
   - [PR TIMES](https://prtimes.jp/main/html/rd/p/000000006.000155638.html)
 - Iwaken Lab. 5周年記念イベントにて「Make with Puppet」を展示
